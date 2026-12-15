@@ -39,9 +39,9 @@
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "balanced";
-            tapping-term-ms = <230>;
+            tapping-term-ms = <300>;
             quick-tap-ms = <175>;
-            require-prior-idle-ms = <125>;
+            require-prior-idle-ms = <200>;
             bindings = <&kp>, <&kp>;
 
             hold-trigger-key-positions = <5 6 7 8 9 16 17 18 19 20 21 28 29 30 31 32 33 40 41 42 43 44 45 55 56 57 58 59 60 61 62 63 72 73 74 75 76 77 78 79>;
@@ -52,9 +52,9 @@
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "balanced";
-            tapping-term-ms = <230>;
+            tapping-term-ms = <300>;
             quick-tap-ms = <175>;
-            require-prior-idle-ms = <125>;
+            require-prior-idle-ms = <200>;
             bindings = <&kp>, <&kp>;
 
             hold-trigger-key-positions = <0 1 2 3 4 10 11 12 13 14 15 22 23 24 25 26 27 34 35 36 37 38 39 46 47 48 49 50 51 52 53 54 64 65 66 67 68 69 70 71>;
@@ -67,7 +67,7 @@
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "tap-preferred";
-            tapping-term-ms = <200>;
+            tapping-term-ms = <300>;
             bindings = <&mo>, <&rgb_ug_status_macro>;
         };
     };
@@ -113,8 +113,8 @@
             display-name = "QWERTY";
             bindings = <
 &kp F1       &kp F2       &kp F3       &kp F4         &kp F5                                                                                                  &kp F6        &kp F7        &kp F8       &kp F9          &kp F10
-&kp GRAVE    &kp N1       &kp N2       &kp N3         &kp N4        &kp N5                                                                            &kp N6  &kp N7        &kp N8        &kp N9       &kp N0          &kp BACKSLASH
-&key_repeat  &kp Q        &kp W        &kp E          &kp R         &kp T                                                                             &kp Y   &kp U         &kp I         &kp O        &kp P           &kp MINUS
+&key_repeat  &kp N1       &kp N2       &kp N3         &kp N4        &kp N5                                                                            &kp N6  &kp N7        &kp N8        &kp N9       &kp N0          &kp BACKSLASH
+&kp GRAVE    &kp Q        &kp W        &kp E          &kp R         &kp T                                                                             &kp Y   &kp U         &kp I         &kp O        &kp P           &kp MINUS
 &caps_word   &hml LGUI A  &hml LALT S  &hml LCTRL D   &hml LSHFT F  &kp G                                                                             &kp H   &hmr RSHFT J  &hmr RCTRL K  &hmr RALT L  &hmr RGUI SEMI  &kp SQT
 &sk LSHFT    &kp Z        &kp X        &kp C          &kp V         &kp B   &kp ESC     &kp UP_ARROW  &kp DOWN      &kp LEFT  &kp RIGHT  &lt 4 RET    &kp N   &kp M         &kp COMMA     &kp DOT      &kp FSLH        &sk RSHFT
 &magic 6 0   &kp HOME     &kp PAGE_UP  &kp PAGE_DOWN  &kp END               &lt 1 BSPC  &lt 2 DEL     &kp INSERT    &kp DOWN  &lt 5 TAB  &lt 3 SPACE          &kp RALT      &kp LBKT      &kp RBKT     &kp GRAVE       &magic 6 0
@@ -207,4 +207,3 @@
         };
     };
 };
-
